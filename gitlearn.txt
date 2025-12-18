@@ -1,1 +1,3 @@
 git i github - nauka
+
+nowy tekst powstały w nowej gałęzi
